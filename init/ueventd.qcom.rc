@@ -663,3 +663,4 @@ firmware_directories /vendor/firmware_mnt/image/ /vendor/firmware-modem/image/
 
 # PROCA dev config
 /dev/proca_config         0440   system     system
+/dev/network_throughput    0660   system     system

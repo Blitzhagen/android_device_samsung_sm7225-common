@@ -27,7 +27,6 @@ vendor/app/TimeService/TimeService.apk
 vendor/app/com.qualcomm.qti.gpudrivers.lito.api30/com.qualcomm.qti.gpudrivers.lito.api30.apk
 vendor/bin/adpl
 vendor/bin/adsprpcd
-vendor/bin/argosd
 vendor/bin/btcoex_cont_config
 vendor/bin/cass
 vendor/bin/cdsprpcd
@@ -176,7 +175,6 @@ vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc
 vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc
 vendor/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc
 vendor/etc/init/android.hardware.wifi@1.0-service.rc
-vendor/etc/init/argos.rc
 vendor/etc/init/btcoex_cont_config.rc
 vendor/etc/init/camera.unihal.rc
 vendor/etc/init/cass.rc

@@ -126,6 +126,10 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio@2.0-impl \
     android.hardware.bluetooth@1.0.vendor
 
+# Argos network throughput booster (open-source, replaces the blob)
+PRODUCT_PACKAGES += \
+    argosd
+
 # Camera: the stock provider covers both legacy interfaces; the AIDL
 # provider-service crashes competing for /dev/video0
 PRODUCT_PACKAGES += \
