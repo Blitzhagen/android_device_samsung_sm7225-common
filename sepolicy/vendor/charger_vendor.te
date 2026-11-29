@@ -1,0 +1,6 @@
+# Offline charging: the health service runs in the charger_vendor domain
+# (transition defined in system/sepolicy) and must read the Samsung
+# power_supply sysfs nodes (battery, ac, sm5714-charger, sec-direct-charger)
+# to determine battery state. Without this the charger UI shows the
+# unknown-battery question mark and the device powers off after ~13s.
+r_dir_file(charger_vendor, sysfs_battery)
