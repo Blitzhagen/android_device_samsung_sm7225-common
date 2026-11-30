@@ -902,16 +902,6 @@ vendor/lib/libwvhidl.so
 vendor/lib/libxml.so
 vendor/lib/libzoomroi.samsung.so
 vendor/lib/mediadrm/libwvdrmengine.so
-vendor/lib/modules/llcc_perfmon.ko
-vendor/lib/modules/modules.alias
-vendor/lib/modules/modules.dep
-vendor/lib/modules/modules.load
-vendor/lib/modules/modules.softdep
-vendor/lib/modules/mpq-adapter.ko
-vendor/lib/modules/mpq-dmx-hw-plugin.ko
-vendor/lib/modules/rdbg.ko
-vendor/lib/modules/rmnet_perf.ko
-vendor/lib/modules/rmnet_shs.ko
 vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDAD_Encoder.so
 vendor/lib/rfsa/adsp/libapps_mem_heap.so
 vendor/lib/rfsa/adsp/libbitml_nsp_skel.so
