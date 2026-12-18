@@ -562,6 +562,12 @@ PRODUCT_PACKAGES += \
     liboffloadhal \
     libdisplayconfig.qti
 
+# OTA recovery self-update (non-A/B): applypatch ships vendor_flash_recovery.rc,
+# which runs install-recovery.sh when persist.vendor.recovery_update=true
+# (Updater/SetupWizard "update recovery" toggle)
+PRODUCT_PACKAGES += \
+    applypatch
+
 # Signing keys (private, not tracked by repo)
 PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/keys/releasekey
 PRODUCT_OTA_PUBLIC_KEYS := vendor/lineage-priv/keys/releasekey
