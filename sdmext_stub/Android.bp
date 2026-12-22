@@ -9,8 +9,9 @@
 // DisplayBuiltIn::CreatePanelfeatures.
 
 cc_library_shared {
-    name: "libsdmextension",
+    name: "libsdmextension_stub",
     vendor: true,
+    stem: "libsdmextension.so",
     srcs: ["sdmextension_stub.cpp"],
     header_libs: ["display_headers"],
     export_include_dirs: ["."],
