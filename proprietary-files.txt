@@ -1387,6 +1387,7 @@ vendor/lib64/libscveObjectSegmentation.so
 vendor/lib64/libscveObjectSegmentation_stub.so
 vendor/lib64/libscveObjectTracker.so
 vendor/lib64/libscveObjectTracker_stub.so
+vendor/lib64/libsdmextension.so
 vendor/lib64/libsdsprpc.so
 vendor/lib64/libsec-ril.so
 vendor/lib64/libsec2qc_conversion.so
